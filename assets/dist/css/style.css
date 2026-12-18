@@ -21,6 +21,11 @@ body {
     padding-bottom: 3rem;
 }
 
+.page-section {
+    padding-top: 4.5rem;
+    padding-bottom: 2.5rem;
+}
+
 .site-footer {
     flex-shrink: 0;
     background-color: #f8f9fa;

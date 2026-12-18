@@ -3,6 +3,30 @@
     padding: 0;
 }
 
+html,
+body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding-top: 0;
+    padding-bottom: 0 !important;
+}
+
+.main {
+    flex: 1 0 auto;
+    padding-bottom: 3rem;
+}
+
+.site-footer {
+    flex-shrink: 0;
+    background-color: #f8f9fa;
+    border-top: 1px solid #e9ecef;
+}
+
 .icon {
     color: #7dc229;
 }
@@ -157,8 +181,8 @@ a {
 
 .whatsapp-float {
     position: fixed;
-    left: 20px;
-    bottom: 20px;
+    right: 24px;
+    bottom: 24px;
     z-index: 1030;
     line-height: 1;
     transition: transform 0.2s ease;

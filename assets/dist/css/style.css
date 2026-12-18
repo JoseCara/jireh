@@ -123,9 +123,6 @@ iframe {
 }
 
 @media (max-width: 640px) {
-    .main {
-        margin-top: 10%;
-    }
     #myCarousel {
         display: none;
     }

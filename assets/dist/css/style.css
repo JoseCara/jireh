@@ -73,12 +73,38 @@ a {
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
 }
 
+#contacto,
+#contacto .col-lg-4,
+#contacto .col-lg-5 {
+    text-align: left;
+    margin-bottom: 0;
+}
+
+#contacto .form-control {
+    border: none;
+    border-radius: 0.35rem;
+}
+
+.btn-brand {
+    color: #ffffff;
+    background-color: #011665;
+    border-color: #011665;
+    font-weight: 600;
+    padding: 0.55rem 1.4rem;
+}
+
+.btn-brand:hover {
+    color: #ffffff;
+    background-color: #02249e;
+    border-color: #02249e;
+}
+
 .demo-social-card {
     background-color: #ffffff;
     color: #333333;
     border-radius: 0.5rem;
     overflow: hidden;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
 }
 
 .demo-social-header {
@@ -87,14 +113,46 @@ a {
     padding: 0.9rem 1rem;
 }
 
+.demo-social-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
 .demo-social-post {
-    padding: 0.9rem 1rem;
+    padding: 0.85rem 1rem;
     border-bottom: 1px solid #eceff1;
-    font-size: 0.9rem;
+    font-size: 0.88rem;
+    text-align: left;
+}
+
+.demo-social-post p {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+.demo-social-thumb {
+    width: 100%;
+    height: 135px;
+    object-fit: cover;
+    border-radius: 0.35rem;
+    margin-bottom: 0.6rem;
 }
 
 .demo-social-post:last-child {
     border-bottom: none;
+}
+
+.contact-meta {
+    border-top: 1px solid rgba(255, 255, 255, 0.28);
+    padding-top: 1rem;
+    font-size: 0.95rem;
+    line-height: 1.8;
 }
 
 .whatsapp-float {

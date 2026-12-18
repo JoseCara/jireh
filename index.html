@@ -135,76 +135,94 @@
 
               <!-- /END THE FEATURETTES -->
 
-              <div id="contacto" class="row bg p-4">
-                  <div class="col-lg-4 mb-4 mb-lg-0">
-                    <h2><i class="fab fa-facebook icon-w" style="font-size: 2rem;"></i> Red Social</h2>
-                    <div class="demo-social-card mt-3">
-                      <div class="demo-social-header d-flex align-items-center">
-                        <i class="fas fa-leaf fa-lg mr-2" style="color: #7dc229;"></i>
-                        <div>
-                          <div class="font-weight-bold">Corporación Lorem</div>
-                          <small class="text-light">@CorporacionLorem · Demo</small>
+              <div id="contacto" class="row bg p-4 p-md-5 mx-0">
+                  <div class="col-lg-5 mb-4 mb-lg-0 d-flex flex-column">
+                    <h2 class="mb-3"><i class="fab fa-facebook icon-w mr-2" style="font-size: 1.9rem;"></i>Red Social</h2>
+                    <div class="demo-social-card d-flex flex-column flex-grow-1">
+                      <div class="demo-social-header d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center">
+                          <div class="demo-social-avatar mr-2">
+                            <i class="fas fa-leaf" style="color: #7dc229;"></i>
+                          </div>
+                          <div>
+                            <div class="font-weight-bold" style="line-height: 1.2;">Corporación Lorem</div>
+                            <small class="text-light">@CorporacionLorem · Demo</small>
+                          </div>
                         </div>
+                        <span class="badge badge-light text-dark px-2 py-1">Seguir</span>
                       </div>
                       <div class="demo-social-post">
-                        <small class="text-muted d-block mb-1">Hace 2 días</small>
+                        <small class="text-muted d-block mb-2"><i class="far fa-clock mr-1"></i>Hace 2 días</small>
+                        <img src="img/banner-1.jpg" class="demo-social-thumb" alt="Publicación ilustrativa">
                         <p class="mb-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum vestibulum.</p>
-                        <small class="text-muted"><i class="far fa-thumbs-up mr-1"></i> 42 &nbsp; <i class="far fa-comment mr-1"></i> 8</small>
+                        <small class="text-muted">
+                          <i class="far fa-thumbs-up mr-1"></i>42 &nbsp;&middot;&nbsp;
+                          <i class="far fa-comment mr-1"></i>8 &nbsp;&middot;&nbsp;
+                          <i class="fas fa-share mr-1"></i>5
+                        </small>
                       </div>
                       <div class="demo-social-post">
-                        <small class="text-muted d-block mb-1">Hace 1 semana</small>
+                        <small class="text-muted d-block mb-1"><i class="far fa-clock mr-1"></i>Hace 1 semana</small>
                         <p class="mb-2">Cras vehicula, mi eget laoreet venenatis, justo arcu aliquet nulla, non porta lectus elit ac odio.</p>
-                        <small class="text-muted"><i class="far fa-thumbs-up mr-1"></i> 67 &nbsp; <i class="far fa-comment mr-1"></i> 14</small>
+                        <small class="text-muted">
+                          <i class="far fa-thumbs-up mr-1"></i>67 &nbsp;&middot;&nbsp;
+                          <i class="far fa-comment mr-1"></i>14 &nbsp;&middot;&nbsp;
+                          <i class="fas fa-share mr-1"></i>9
+                        </small>
                       </div>
-                      <div class="demo-social-post bg-light text-center">
+                      <div class="demo-social-post bg-light text-center mt-auto">
                         <small class="text-muted">Feed social de muestra (contenido ficticio)</small>
                       </div>
                     </div>
                   </div>
 
-                  <div class="col-lg-8 pl-lg-5">
-                    <h2><i class="fas fa-id-card-alt icon-w" style="font-size: 2rem;"></i> Contáctanos</h2><br>
+                  <div class="col-lg-7 pl-lg-4 d-flex flex-column">
+                    <h2 class="mb-3"><i class="fas fa-id-card-alt icon-w mr-2" style="font-size: 1.9rem;"></i>Contáctanos</h2>
 
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Escríbenos un mensaje de prueba.</p>
+                    <p class="mb-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Escríbenos un mensaje de prueba.</p>
 
-                    <form id="demo-contact-form" onsubmit="enviar_demo(event)">
+                    <form id="demo-contact-form" class="d-flex flex-column flex-grow-1" onsubmit="enviar_demo(event)">
 
-                      <div class="form-group">
-                        <label for="contact-name">Nombres:</label>
-                        <input type="text" class="form-control" id="contact-name" placeholder="Nombre completo" required>
+                      <div class="form-row">
+                        <div class="form-group col-md-6">
+                          <label for="contact-name">Nombres:</label>
+                          <input type="text" class="form-control" id="contact-name" placeholder="Nombre completo" required>
+                        </div>
+                        <div class="form-group col-md-6">
+                          <label for="contact-email">Correo:</label>
+                          <input type="email" class="form-control" id="contact-email" placeholder="nombre@ejemplo.com" required>
+                        </div>
                       </div>
 
-                      <div class="form-group">
-                        <label for="contact-address">Dirección y Ciudad:</label>
-                        <input type="text" class="form-control" id="contact-address" placeholder="Ciudad Ejemplo, País Ficticio">
-                      </div>
-
-                      <div class="form-group">
-                        <label for="contact-phone">Número telefónico o WhatsApp:</label>
-                        <input type="text" class="form-control" id="contact-phone" placeholder="+00 000-0000000">
-                      </div>
-
-                      <div class="form-group">
-                        <label for="contact-email">Correo:</label>
-                        <input type="email" class="form-control" id="contact-email" placeholder="nombre@ejemplo.com" required>
+                      <div class="form-row">
+                        <div class="form-group col-md-6">
+                          <label for="contact-address">Dirección y Ciudad:</label>
+                          <input type="text" class="form-control" id="contact-address" placeholder="Ciudad Ejemplo, País Ficticio">
+                        </div>
+                        <div class="form-group col-md-6">
+                          <label for="contact-phone">Teléfono o WhatsApp:</label>
+                          <input type="text" class="form-control" id="contact-phone" placeholder="+00 000-0000000">
+                        </div>
                       </div>
 
                       <div class="form-group">
                         <label for="contact-message">Mensaje:</label>
-                        <textarea class="form-control" id="contact-message" rows="3" placeholder="Escribe tu mensaje de prueba..."></textarea>
+                        <textarea class="form-control" id="contact-message" rows="4" placeholder="Escribe tu mensaje de prueba..."></textarea>
                       </div>
 
-                      <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+                      <div class="mb-4">
+                        <button type="submit" class="btn btn-brand">Enviar mensaje</button>
+                      </div>
 
-                      <div id="form-demo-alert" class="alert alert-light text-dark mt-3 d-none" role="alert">
+                      <div id="form-demo-alert" class="alert alert-light text-dark mt-3 mb-0 d-none" role="alert">
                         <strong>Modo demostración:</strong> Formulario validado correctamente. Ningún dato real fue enviado.
                       </div>
 
-                      <p class="mt-4 mb-0">
-                        <i class="fas fa-phone mr-2"></i>+00 000-0000000 <br>
-                        <i class="fas fa-envelope-open-text mr-2"></i>Email: <a class="link-email" href="mailto:contacto@loremcorp.example">contacto@loremcorp.example</a> <br>
-                        <i class="fas fa-map-marker-alt mr-2"></i>Ciudad Ejemplo - País Ficticio <br>
-                      </p>
+                      <div class="contact-meta mt-auto pt-3">
+                        <div><i class="fas fa-phone mr-2"></i>+00 000-0000000</div>
+                        <div><i class="fas fa-envelope-open-text mr-2"></i>Email: <a class="link-email" href="mailto:contacto@loremcorp.example">contacto@loremcorp.example</a></div>
+                        <div><i class="fas fa-map-marker-alt mr-2"></i>Ciudad Ejemplo - País Ficticio</div>
+                      </div>
 
                     </form>
 

@@ -1,24 +1,22 @@
-
-*{
- margin: 0%;
- padding:0;
+* {
+    margin: 0;
+    padding: 0;
 }
 
-
-.icon{
-    color:#7dc229;
+.icon {
+    color: #7dc229;
 }
 
-.icon-w{
-    color:#7dc229;
+.icon-w {
+    color: #ffffff;
 }
 
-.tutulo{
-    color:#7dc229;
+.tutulo {
+    color: #7dc229;
 }
 
-a{
-    color:#7dc229;
+a {
+    color: #7dc229;
 }
 
 .btn-secondary {
@@ -27,53 +25,108 @@ a{
     border-color: #6c757d;
 }
 
-#banner-color{
+#banner-color {
     background-color: #7dc229;
-    height:30%;
+    height: 30%;
 }
 
 .bg {
     background-color: #7dc229;
-    color:white;
+    color: white;
+    border-radius: 0.5rem;
 }
 
-.link-email{
+.link-email {
     cursor: pointer;
     text-decoration: none;
-    color:white;
-}
-
-.l1{
     color: white;
 }
 
-.wts{
+.link-email:hover {
+    color: #e9f7d6;
+    text-decoration: underline;
+}
+
+.l1 {
+    color: white;
+}
+
+.wts {
     background-color: #01e675;
     color: #fff !important;
 }
 
-.nav-link{
+.nav-link {
     cursor: pointer;
 }
 
-iframe { 
-    display:block; 
-    width:100%; 
-    border:none; 
+.navbar-brand img {
+    height: 46px;
+    width: auto;
 }
 
-.img-v{
-    display:block; 
-    width:100%; 
-    border:none; 
+.featurette-img {
+    width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+    object-fit: cover;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
 }
 
-@media (max-width: 640px) { 
-  .main{
-    margin-top: 10%;
-   }
-   #myCarousel{
-       display: none;
-   }  
+.demo-social-card {
+    background-color: #ffffff;
+    color: #333333;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
 
- }
+.demo-social-header {
+    background-color: #011665;
+    color: #ffffff;
+    padding: 0.9rem 1rem;
+}
+
+.demo-social-post {
+    padding: 0.9rem 1rem;
+    border-bottom: 1px solid #eceff1;
+    font-size: 0.9rem;
+}
+
+.demo-social-post:last-child {
+    border-bottom: none;
+}
+
+.whatsapp-float {
+    position: fixed;
+    left: 20px;
+    bottom: 20px;
+    z-index: 1030;
+    line-height: 1;
+    transition: transform 0.2s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.08);
+}
+
+iframe {
+    display: block;
+    width: 100%;
+    border: none;
+}
+
+.img-v {
+    display: block;
+    width: 100%;
+    border: none;
+}
+
+@media (max-width: 640px) {
+    .main {
+        margin-top: 10%;
+    }
+    #myCarousel {
+        display: none;
+    }
+}
